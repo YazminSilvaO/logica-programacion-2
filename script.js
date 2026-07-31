@@ -1,3 +1,6 @@
+//Agregue html, pero lo corri con prompt sync en la terminal de VSC
+
+
 const prompt = require('prompt-sync')();
 
 let gradosC 
